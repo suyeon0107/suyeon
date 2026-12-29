@@ -6,6 +6,7 @@ import HumanRightsGuide from "@/components/HumanRightsGuide";
 import LaborRightsChatbot from "@/components/LaborRightsChatbot";
 import SocialPresentationPicker from "@/components/SocialPresentationPicker";
 import SocialQuizGame from "@/components/SocialQuizGame";
+import SocialWorksheets from "@/components/SocialWorksheets";
 import StudentActivityTracker from "@/components/StudentActivityTracker";
 import { 
   ExploreApp, 
@@ -28,7 +29,7 @@ import {
 } from "lucide-react";
 
 export default function HomePage() {
-  const [activeApp, setActiveApp] = useState<"quiz" | "social-quiz" | "human-rights" | "labor-rights" | "social-picker" | "activity-tracker" | "explore" | "review" | "about" | null>(null);
+  const [activeApp, setActiveApp] = useState<"quiz" | "social-quiz" | "human-rights" | "labor-rights" | "worksheets" | "social-picker" | "activity-tracker" | "explore" | "review" | "about" | null>(null);
 
   // 카테고리 폴더별 메뉴 데이터 (Neo-Brutalism Color Mapping)
   const menuCategories = [
@@ -60,6 +61,14 @@ export default function HomePage() {
           icon: GraduationCap,
           solidBg: "bg-[#ff66c4]", // Pink
           description: "중3 사회 1~3단원 핵심 개념 퀴즈",
+        },
+        {
+          id: "worksheets" as const,
+          label: "학습지",
+          emoji: "📂",
+          icon: FolderOpen,
+          solidBg: "bg-[#7ed957]", // Lime Green
+          description: "중3 사회 2단원 학습지 등 단원별 학습지 폴더 (다운로드 & 미리보기)",
         },
       ],
     },
@@ -142,6 +151,7 @@ export default function HomePage() {
           <span className="text-base sm:text-lg font-black text-black tracking-tight">
             {activeApp === "activity-tracker" && "📊 학급 활동 기록 및 점수 관리"}
             {activeApp === "social-quiz" && "🏛️ 중3 사회 단원별 개념 퀴즈"}
+            {activeApp === "worksheets" && "📂 사회 > 학습지 폴더"}
             {activeApp === "social-picker" && "🎯 발표자 랜덤 추첨기"}
             {activeApp === "human-rights" && "⚖️ 인권구제 가이드 & 시뮬레이터"}
             {activeApp === "labor-rights" && "🤖 청소년 노동인권 지킴이 챗봇"}
@@ -157,6 +167,7 @@ export default function HomePage() {
           <div className="mx-auto max-w-6xl">
             {activeApp === "activity-tracker" && <StudentActivityTracker />}
             {activeApp === "social-quiz" && <SocialQuizGame />}
+            {activeApp === "worksheets" && <SocialWorksheets />}
             {activeApp === "social-picker" && <SocialPresentationPicker />}
             {activeApp === "human-rights" && <HumanRightsGuide />}
             {activeApp === "labor-rights" && <LaborRightsChatbot onClose={() => setActiveApp(null)} />}

@@ -67,6 +67,12 @@ export default function Header() {
           >
             <span>🏛️ 사회 퀴즈</span>
           </Link>
+          <Link 
+            href="/worksheets" 
+            className="text-xs sm:text-sm font-bold text-slate-700 hover:text-indigo-600 transition-colors duration-200 flex items-center gap-1 whitespace-nowrap shrink-0"
+          >
+            <span>📂 학습지</span>
+          </Link>
 
           <div className="h-4 w-px bg-slate-200 shrink-0" />
 
@@ -161,6 +167,13 @@ export default function Header() {
               onClick={() => setIsMenuOpen(false)}
             >
               🏛️ 사회 퀴즈
+            </Link>
+            <Link
+              href="/worksheets"
+              className="block rounded-xl px-3 py-2 font-medium text-slate-700 hover:bg-slate-100"
+              onClick={() => setIsMenuOpen(false)}
+            >
+              📂 학습지
             </Link>
 
             <div className="pt-2 pb-1 border-t border-slate-100 font-bold text-slate-400 text-[11px] px-3">
