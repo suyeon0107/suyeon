@@ -11,7 +11,7 @@ export default function Header() {
 
   return (
     <header className="sticky top-0 z-50 w-full border-b border-slate-200 bg-white/90 backdrop-blur-md transition-colors duration-300">
-      <div className="mx-auto flex max-w-7xl h-16 items-center justify-between px-4 sm:px-6 lg:px-8">
+      <div className="mx-auto flex max-w-7xl h-16 items-center justify-between gap-4 px-4 sm:px-6 lg:px-8">
         {/* 좌측: 홈/뒤로가기 + 브랜드 */}
         <div className="flex items-center gap-3">
           {/* 홈 버튼 */}
@@ -38,83 +38,83 @@ export default function Header() {
         </div>
 
         {/* 데스크탑 네비게이션 */}
-        <nav className="hidden md:flex items-center gap-4 lg:gap-5 overflow-x-auto scrollbar-none py-1">
+        <nav className="hidden lg:flex items-center gap-2.5 xl:gap-3.5 py-1 min-w-0">
           <Link 
             href="/" 
-            className="text-xs sm:text-sm font-extrabold text-slate-700 hover:text-indigo-600 transition-colors duration-200 whitespace-nowrap shrink-0"
+            className="text-xs xl:text-[13px] font-extrabold text-slate-700 hover:text-indigo-600 transition-colors duration-200 whitespace-nowrap shrink-0"
           >
             홈
           </Link>
 
-          <div className="h-4 w-px bg-slate-200 shrink-0" />
+          <div className="h-3.5 w-px bg-slate-200 shrink-0" />
 
           {/* 사회 폴더 */}
           <Link 
             href="/human-rights" 
-            className="text-xs sm:text-sm font-bold text-slate-700 hover:text-indigo-600 transition-colors duration-200 flex items-center gap-1 whitespace-nowrap shrink-0"
+            className="text-xs xl:text-[13px] font-bold text-slate-700 hover:text-indigo-600 transition-colors duration-200 flex items-center gap-1 whitespace-nowrap shrink-0"
           >
-            <span>⚖️ 인권구제 가이드</span>
+            <span>⚖️ 인권구제</span>
           </Link>
           <Link 
             href="/labor-rights" 
-            className="text-xs sm:text-sm font-bold text-slate-700 hover:text-indigo-600 transition-colors duration-200 flex items-center gap-1 whitespace-nowrap shrink-0"
+            className="text-xs xl:text-[13px] font-bold text-slate-700 hover:text-indigo-600 transition-colors duration-200 flex items-center gap-1 whitespace-nowrap shrink-0"
           >
-            <span>🤖 노동인권 챗봇</span>
+            <span>🤖 노동인권</span>
           </Link>
           <Link 
             href="/social-quiz" 
-            className="text-xs sm:text-sm font-bold text-slate-700 hover:text-indigo-600 transition-colors duration-200 flex items-center gap-1 whitespace-nowrap shrink-0"
+            className="text-xs xl:text-[13px] font-bold text-slate-700 hover:text-indigo-600 transition-colors duration-200 flex items-center gap-1 whitespace-nowrap shrink-0"
           >
-            <span>🏛️ 사회 퀴즈</span>
+            <span>🏛️ 사회퀴즈</span>
           </Link>
           <Link 
             href="/worksheets" 
-            className="text-xs sm:text-sm font-bold text-slate-700 hover:text-indigo-600 transition-colors duration-200 flex items-center gap-1 whitespace-nowrap shrink-0"
+            className="text-xs xl:text-[13px] font-bold text-slate-700 hover:text-indigo-600 transition-colors duration-200 flex items-center gap-1 whitespace-nowrap shrink-0"
           >
             <span>📂 학습지</span>
           </Link>
 
-          <div className="h-4 w-px bg-slate-200 shrink-0" />
+          <div className="h-3.5 w-px bg-slate-200 shrink-0" />
 
           {/* 역사 폴더 */}
           <Link 
             href="/quiz" 
-            className="text-xs sm:text-sm font-bold text-slate-700 hover:text-purple-600 transition-colors duration-200 flex items-center gap-1 whitespace-nowrap shrink-0"
+            className="text-xs xl:text-[13px] font-bold text-slate-700 hover:text-purple-600 transition-colors duration-200 flex items-center gap-1 whitespace-nowrap shrink-0"
           >
-            <span>🎮 역사 퀴즈</span>
+            <span>🎮 역사퀴즈</span>
           </Link>
           <Link 
             href="/explore" 
-            className="text-xs sm:text-sm font-bold text-slate-700 hover:text-purple-600 transition-colors duration-200 flex items-center gap-1 whitespace-nowrap shrink-0"
+            className="text-xs xl:text-[13px] font-bold text-slate-700 hover:text-purple-600 transition-colors duration-200 flex items-center gap-1 whitespace-nowrap shrink-0"
           >
-            <span>📚 학습 백과</span>
+            <span>📚 백과</span>
           </Link>
           <Link 
             href="/review" 
-            className="text-xs sm:text-sm font-bold text-slate-700 hover:text-purple-600 transition-colors duration-200 flex items-center gap-1 whitespace-nowrap shrink-0"
+            className="text-xs xl:text-[13px] font-bold text-slate-700 hover:text-purple-600 transition-colors duration-200 flex items-center gap-1 whitespace-nowrap shrink-0"
           >
-            <span>📝 복습 노트</span>
+            <span>📝 복습</span>
           </Link>
 
-          <div className="h-4 w-px bg-slate-200 shrink-0" />
+          <div className="h-3.5 w-px bg-slate-200 shrink-0" />
 
           {/* 학습 도구 폴더 */}
           <Link 
             href="/activity-tracker" 
-            className="text-xs sm:text-sm font-bold text-slate-700 hover:text-emerald-600 transition-colors duration-200 flex items-center gap-1 whitespace-nowrap shrink-0"
+            className="text-xs xl:text-[13px] font-bold text-slate-700 hover:text-emerald-600 transition-colors duration-200 flex items-center gap-1 whitespace-nowrap shrink-0"
           >
-            <span>📊 활동 기록</span>
+            <span>📊 활동기록</span>
           </Link>
           <Link 
             href="/social-picker" 
-            className="text-xs sm:text-sm font-bold text-slate-700 hover:text-rose-600 transition-colors duration-200 flex items-center gap-1 whitespace-nowrap shrink-0"
+            className="text-xs xl:text-[13px] font-bold text-slate-700 hover:text-rose-600 transition-colors duration-200 flex items-center gap-1 whitespace-nowrap shrink-0"
           >
-            <span>🎯 발표자 추첨기</span>
+            <span>🎯 추첨기</span>
           </Link>
         </nav>
 
         {/* 모바일 메뉴 버튼 */}
-        <div className="flex md:hidden">
+        <div className="flex lg:hidden">
           <button
             onClick={() => setIsMenuOpen(!isMenuOpen)}
             type="button"
@@ -134,7 +134,7 @@ export default function Header() {
 
       {/* 모바일 드롭다운 */}
       {isMenuOpen && (
-        <div className="md:hidden border-b border-slate-200 bg-white transition-all duration-300 ease-in-out" id="mobile-menu">
+        <div className="lg:hidden border-b border-slate-200 bg-white transition-all duration-300 ease-in-out" id="mobile-menu">
           <div className="space-y-1 px-4 pb-4 pt-2 text-xs sm:text-sm">
             <Link
               href="/"

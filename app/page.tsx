@@ -225,7 +225,11 @@ export default function HomePage() {
               </div>
 
               {/* 카테고리 아이템 카드 그리드 (Neo-Brutalism Cards) */}
-              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+              <div
+                className={`grid grid-cols-1 sm:grid-cols-2 ${
+                  sec.items.length === 4 ? "lg:grid-cols-2" : "lg:grid-cols-3"
+                } gap-5`}
+              >
                 {sec.items.map((item) => (
                   <button
                     key={item.id}
